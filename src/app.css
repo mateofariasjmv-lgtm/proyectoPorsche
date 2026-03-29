@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* --- COLOR DE FONDO OSCURO --- */
+body {
+  background: #0a0a0a; /* Cambiado de blanco a negro profundo */
+  color: #ffffff;      /* Texto en blanco */
+}
+
+/* --- ESTILO DEL MENÚ --- */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.9); /* Fondo menú oscuro con transparencia */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  z-index: 1000;
+  border-bottom: 1px solid #333;
+}
+
+nav h1 {
+  letter-spacing: 3px;
+  color: #ffffff;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 30px;
+}
+
+/* Color de texto menú */
+nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Hover en menú (Rojo Porsche) */
+nav ul li a:hover {
+  color: #d5001c;
+}
+
+/* --- SECCIÓN HERO (FONDO PRINCIPAL) --- */
+.hero {
+  height: 100vh;
+  /* Ruta ajustada para assets locales */
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+              url("./assets/porsche.JPEG") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 70px;
+  letter-spacing: 4px;
+  color: #ffffff;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 22px;
+  color: #eeeeee;
+}
+
+/* Botón de explorar */
+.hero button {
+  margin-top: 30px;
+  padding: 15px 40px;
+  background: #d5001c; /* Cambiado a rojo para resaltar */
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #ffffff;
+  color: #000000;
+  transform: scale(1.05);
+}
+
+/* --- SECCIONES --- */
+section {
+  padding: 100px 10%;
+}
+
+.intro {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.intro h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.intro p {
+  color: #cccccc; /* Gris claro para lectura suave */
+  line-height: 1.8;
+}
+
+.evolution h2, .models h2, .gallery h2 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 60px;
+  color: #ffffff;
+}
+
+/* --- TARJETAS DE EVOLUCIÓN --- */
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.card {
+  background: #1a1a1a; /* Fondo gris muy oscuro */
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.4s;
+  border: 1px solid #333;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  color: #d5001c;
+  margin-bottom: 10px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #d5001c;
+}
+
+/* --- MODELOS --- */
+.model-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+
+.model {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.model img {
+  width: 100%;
+  transition: 0.5s;
+}
+
+.model:hover img {
+  transform: scale(1.1);
+}
+
+/* Título de los otros modelos */
+.model-title {
+  position: absolute;
+  bottom: 0;
+  background: rgba(213, 0, 28, 0.85); /* Rojo Porsche transparente */
+  color: white;
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* --- GALERÍA --- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: 0.4s;
+  border-radius: 8px;
+}
+
+.gallery-grid img:hover {
+  filter: brightness(1.2);
+  cursor: pointer;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #000000;
+  text-align: center;
+  padding: 60px;
+  margin-top: 60px;
+  color: #666666;
+  border-top: 1px solid #222;
+}
+
+/* --- SELECTOR DE COLORES --- */
+.selector {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.selector button {
+    margin: 5px;
+    padding: 10px 25px;
+    border: none;
+    background: #d5001c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.selector button:hover {
+    background: white;
+    color: black;
+}

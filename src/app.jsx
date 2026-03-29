@@ -1,4 +1,4 @@
-import "./App.css";
+import "./app.css";
 import { useEffect } from "react";
 
 // 1. IMPORTACIÓN DE IMÁGENES LOCALES
@@ -10,6 +10,7 @@ import cayman from "./assets/Porsche 718 Cayman.JPEG";
 import rojo from "./assets/rojo.JPEG";
 import amarillo from "./assets/Amarillo.JPEG";
 import verde from "./assets/verde.JPEG";
+
 
 function App() {
 
